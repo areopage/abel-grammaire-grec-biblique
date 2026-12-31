@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Merci de citer l'édition imprimée et cette transcription. / Please cite the printed edition and this transcription."
+type: dataset
+title: "F.-M. Abel, Grammaire du grec biblique (1927) : transcription numérique"
+version: 1.0.0
+date-released: 2026-12-31
+license: CC-BY-4.0
+authors:
+  - name: "Bible Parser"
+    website: "https://www.bibleparser.net/"
+references:
+  - type: book
+    title: "Grammaire du grec biblique, suivie d'un choix de papyrus"
+    edition: "2e éd."
+    year: 1927
+    publisher:
+      name: "J. Gabalda et Fils"
+      city: Paris
+    authors:
+      - family-names: Abel
+        given-names: Félix-Marie
